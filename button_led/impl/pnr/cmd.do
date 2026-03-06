@@ -1,0 +1,16 @@
+-d C:\Users\camgr\OneDrive\Documents\FPGAProjects\button_led\impl\gwsynthesis\button_led.vg
+-p GW2AR-18C-QFN88-8
+-pn GW2AR-LV18QN88C8/I7
+-cst C:\Users\camgr\OneDrive\Documents\FPGAProjects\button_led\src\button_led.cst
+-cfg C:\Users\camgr\OneDrive\Documents\FPGAProjects\button_led\impl\pnr\device.cfg
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-place_option 0
+-route_option 0
+-clock_route_order 0
+-correct_hold 1
+-route_maxfan 23
+-global_freq 100.000

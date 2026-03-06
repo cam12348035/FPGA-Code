@@ -1,0 +1,26 @@
+//Copyright (C)2014-2025 Gowin Semiconductor Corporation.
+//All rights reserved. 
+//File Title: Physical Constraints file
+//Tool Version: V1.9.12.01 (64-bit)
+//Part Number: GW2AR-LV18QN88C8/I7
+//Device: GW2AR-18
+//Device Version: C
+//Created Time: Thu 03 05 21:17:24 2026
+
+
+IO_LOC "outvoltage[5]" 20;
+IO_PORT "outvoltage[5]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "outvoltage[4]" 19;
+IO_PORT "outvoltage[4]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "outvoltage[3]" 18;
+IO_PORT "outvoltage[3]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "outvoltage[2]" 17;
+IO_PORT "outvoltage[2]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "outvoltage[1]" 16;
+IO_PORT "outvoltage[1]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "outvoltage[0]" 15;
+IO_PORT "outvoltage[0]" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "clk" 4;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC "button" 73;
+IO_PORT "button" IO_TYPE=LVCMOS33 PULL_MODE=UP;

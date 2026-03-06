@@ -1,0 +1,10 @@
+[
+ {
+  "InstFile" : "C:/Users/camgr/OneDrive/Documents/FPGAProjects/board_test1/src/firstverilog.v",
+  "InstLine" : 1,
+  "InstName" : "led",
+  "ModuleFile" : "C:/Users/camgr/OneDrive/Documents/FPGAProjects/board_test1/src/firstverilog.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "led"
+ }
+]
